@@ -1,0 +1,14 @@
+[project]
+name = "feat-eng-transformer"
+version = "0.1.0"
+description = "Custom feature engineering transformer for signal processing"
+authors = [{name = "MatheusESanto"}]
+dependencies = [
+    "numpy",
+    "scikit-learn",
+    "PyWavelets"
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
